@@ -88,6 +88,7 @@ Checking whether an announced data center campus is actually advancing requires 
 - [Climate Neutral Data Centre Pact](https://www.climateneutraldatacentre.net/) - European operator self-regulatory initiative on energy efficiency, clean power, water conservation, and circular economy targets.
 - [IEA — Data Centres and Data Transmission Networks](https://www.iea.org/energy-system/buildings/data-centres-and-data-transmission-networks) - International Energy Agency global electricity demand analysis and forecasts for data centers and AI workloads.
 - [LBNL US Data Center Energy Usage Report](https://eta.lbl.gov/publications/2024-united-states-data-center-energy) - Benchmark federal study of historical and projected US data center electricity consumption.
+- [Machine Learning for Renewable-Powered Data Centers and AI Workloads (Sustainability, 2026)](https://www.mdpi.com/2071-1050/18/23/12320) - PRISMA systematic review of 145 studies on ML-enabled workload shifting, cooling control, grid interaction, and renewable integration across simulation and field deployments.
 - [WRI Aqueduct Water Risk Atlas](https://www.wri.org/aqueduct) - Open global mapping of baseline water stress, drought risk, and seasonal variability used in site selection.
 
 ## Calculators & Open Specifications
